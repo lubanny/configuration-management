@@ -1,0 +1,14 @@
+# Основные команды
+ls /
+cd /docs/notes/2026
+ls .
+rev text.txt
+rev /readme.txt
+uname
+cd ..
+ls
+cd /missing
+rev /docs
+uname extra
+clear
+ls /

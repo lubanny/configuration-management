@@ -1,0 +1,9 @@
+# Проверка команд и ошибок
+ls
+ls /missing
+cd /docs
+ls
+cd /docs/notes/2026
+ls
+cd /
+unknown

@@ -1,0 +1,12 @@
+# Изменения существуют только до завершения программы
+ls /
+mkdir /new
+ls /
+cd /new
+mkdir nested
+ls
+mkdir nested
+mkdir /missing/child
+cd /docs/notes/2026
+rev text.txt
+unknown
